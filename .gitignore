@@ -1,0 +1,28 @@
+# ===== Python =====
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+
+# ===== Environment files =====
+.env
+.env.*
+!.env.example
+
+# ===== Node / Frontend =====
+node_modules/
+dist/
+build/
+
+# ===== Logs =====
+*.log
+
+# ===== IDE / Editor =====
+.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+
